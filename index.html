@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Esraa Mostafa Mohamed — Portfolio</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#7c3aed;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#081127 0%,#071022 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:1000px;margin:36px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),#2dd4bf);font-weight:700;color:#021;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:1.6rem}
+    .role{color:var(--muted);margin-top:4px}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 4px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .about p{color:var(--muted);margin:0}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    .contact a{color:#dbeafe;text-decoration:none;font-weight:600}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:0.85rem;color:var(--muted)}
+
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:0;font-size:1rem}
+    .project p{margin:6px 0 0;color:var(--muted);font-size:0.92rem}
+    .proj-meta{margin-top:8px;font-size:0.85rem;color:var(--muted)}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+
+    /* small utilities */
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#06b6d4);color:#021;text-decoration:none;font-weight:700}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">ES</div>
+      <div>
+        <h1>Esraa Mostafa Mohamed</h1>
+        <div class="role">Front‑End Developer — E‑Commerce Enthusiast</div>
+      </div>
+      <div style="margin-left:auto;text-align:right;">
+        <div class="muted">Location</div>
+        <div>Egypt</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <section class="about">
+          <h2 style="margin-top:0">About Me</h2>
+          <p>I build clean, responsive front‑end interfaces with a focus on user experience and simple, maintainable code. I enjoy working on e‑commerce projects and learning modern front‑end tools.</p>
+        </section>
+
+        <section style="margin-top:18px">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="project">
+              <h3>E‑Commerce Website</h3>
+              <p>A simple modern online shop with product listing, details, responsive layout, search and sorting features.</p>
+              <div class="proj-meta">Technologies: HTML · CSS · JavaScript</div>
+            </article>
+
+            <article class="project">
+              <h3>Portfolio Website</h3>
+              <p>A single‑page portfolio to showcase projects, skills and contact information. Lightweight and responsive.</p>
+              <div class="proj-meta">Technologies: HTML · CSS</div>
+            </article>
+
+          </div>
+        </section>
+
+        <section style="margin-top:18px">
+          <h2>Education</h2>
+          <p class="muted">Computer Science Student — Banha University</p>
+        </section>
+
+      </main>
+
+      <aside class="card">
+        <section>
+          <h3>Contact</h3>
+          <div class="contact">
+            <div>Email: <a href="mailto:esrawahdan110@gmail.com">esrawahdan110.com</a></div>
+            <div>Phone: <a href="tel:+201149560567">+20 1149560567</a></div>
+            <div>GitHub: <a href="https://github.com/esraamostafawahdan" target="_blank">github.com/esraa</a></div>
+            <div>LinkedIn: <a href="https://www.linkedin.com/in/esraa-moustafa-738843347/" target="_blank">linkedin.com/in/esraa</a></div>
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h3>Skills</h3>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">Bootstrap</span>
+            <span class="skill">Git</span>
+          </div>
+        </section>
+
+        <!-- <section style="margin-top:12px">
+          <h3>Quick Links</h3>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn" href="mailto:esrawahdan110@gmail.com">Contact Me</a>
+          </div>
+        </section> -->
+      </aside>
+    </div>
+
+    <footer>
+      Built by Esraa • Available for freelance & collaboration
+    </footer>
+  </div>
+</body>
+</html>
